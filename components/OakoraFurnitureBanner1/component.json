@@ -1,0 +1,31 @@
+{
+  "key": "OakoraFurnitureBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "OakoraFurnitureBanner1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "primaryButton",
+    "primaryHref",
+    "secondaryButton",
+    "secondaryHref",
+    "image",
+    "imageAlt"
+  ],
+  "defaultContent": {
+    "id": "home",
+    "eyebrow": "SOLID WOOD & CUSTOM FURNITURE",
+    "title": "Furniture Made",
+    "titleHighlight": "For Real Living",
+    "description": "Handcrafted sofas, beds, dining sets and storage that bring warmth, comfort and lasting style to every room.",
+    "primaryButton": "Shop the Collection",
+    "primaryHref": "#services",
+    "secondaryButton": "Talk to Us",
+    "secondaryHref": "#contact",
+    "image": "assets/images/banner.webp",
+    "imageAlt": "Warm living room with a grey sofa and wooden coffee table"
+  }
+}

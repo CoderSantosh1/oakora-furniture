@@ -1,0 +1,39 @@
+{
+  "key": "OakoraFurnitureFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "OakoraFurnitureFAQ1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "FAQS",
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "items": [
+      {
+        "question": "What types of furniture do you offer?",
+        "answer": "We offer living room, bedroom, dining and office furniture, along with storage units and custom-made pieces."
+      },
+      {
+        "question": "Can I order a custom size or finish?",
+        "answer": "Yes. Share your measurements and preferred wood finish or fabric, and our team will prepare a design and quote."
+      },
+      {
+        "question": "Do you deliver and assemble?",
+        "answer": "Yes. We deliver to your home and our team assembles the furniture at no extra effort from you."
+      },
+      {
+        "question": "How long does delivery take?",
+        "answer": "Ready pieces usually ship within a few days. Custom orders take longer, and we confirm the timeline before you pay."
+      },
+      {
+        "question": "Is there a warranty on your furniture?",
+        "answer": "Our furniture comes with a warranty against manufacturing defects. Terms vary by material and product."
+      }
+    ]
+  }
+}

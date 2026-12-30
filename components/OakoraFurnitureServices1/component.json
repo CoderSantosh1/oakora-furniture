@@ -1,0 +1,43 @@
+{
+  "key": "OakoraFurnitureServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "OakoraFurnitureServices1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "subtitle",
+    "cardHref",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "OUR COLLECTIONS",
+    "title": "Explore Our",
+    "titleHighlight": "Furniture Range",
+    "subtitle": "From the living room to the home office, find pieces that fit your space, your style and your budget.",
+    "cardHref": "#contact",
+    "items": [
+      {
+        "title": "Living Room Sofas",
+        "image": "assets/images/living-sofa.webp",
+        "alt": "Green velvet three seater sofa"
+      },
+      {
+        "title": "Bedroom Furniture",
+        "image": "assets/images/bedroom.webp",
+        "alt": "Upholstered bed with bench and side cabinets"
+      },
+      {
+        "title": "Dining Sets",
+        "image": "assets/images/dining.webp",
+        "alt": "Dining table with green velvet chairs"
+      },
+      {
+        "title": "Study & Office",
+        "image": "assets/images/study-desk.webp",
+        "alt": "Wooden study desk and chair"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "key": "OakoraFurnitureContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "OakoraFurnitureContact1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "firstNameLabel",
+    "lastNameLabel",
+    "emailLabel",
+    "phoneLabel",
+    "subjectLabel",
+    "messageLabel",
+    "buttonText"
+  ],
+  "defaultContent": {
+    "eyebrow": "CONTACT US",
+    "title": "Get in",
+    "titleHighlight": "Touch",
+    "description": "Have a question, need a quote, or want a custom piece for your home? Fill out the form below and our team will get back to you shortly.",
+    "firstNameLabel": "First Name *",
+    "lastNameLabel": "Last Name *",
+    "emailLabel": "Email *",
+    "phoneLabel": "Phone Number *",
+    "subjectLabel": "Subject *",
+    "messageLabel": "Message *",
+    "buttonText": "Send Message"
+  }
+}

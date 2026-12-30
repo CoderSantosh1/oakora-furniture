@@ -1,0 +1,38 @@
+{
+  "key": "OakoraFurnitureFeatures1",
+  "sectionType": "Features",
+  "folder": "features",
+  "name": "OakoraFurnitureFeatures1",
+  "editorFields": [
+    "icon",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "icon": "Sofa",
+    "title": "Crafted to Last",
+    "items": [
+      {
+        "icon": "Headset",
+        "title": "Design",
+        "text": "Expert Advice",
+        "badge": "24/7"
+      },
+      {
+        "icon": "Calendar",
+        "title": "Fast",
+        "text": "Home Delivery"
+      },
+      {
+        "icon": "Shield",
+        "title": "5-Year",
+        "text": "Warranty"
+      },
+      {
+        "icon": "Settings",
+        "title": "Custom",
+        "text": "Made to Order"
+      }
+    ]
+  }
+}

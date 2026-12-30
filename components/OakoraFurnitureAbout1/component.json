@@ -1,0 +1,44 @@
+{
+  "key": "OakoraFurnitureAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "OakoraFurnitureAbout1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "imageSecondary",
+    "imageSecondaryAlt",
+    "stats"
+  ],
+  "defaultContent": {
+    "eyebrow": "ABOUT US",
+    "title": "Your Trusted Home of",
+    "titleHighlight": "Timeless Furniture",
+    "description": "Oakora designs and builds furniture for homes, offices and studios. Our craftspeople pair seasoned wood with durable fabrics, so every piece looks beautiful and stays dependable through years of daily use.",
+    "image": "assets/images/about-showroom.webp",
+    "imageAlt": "Styled living room with a leather sofa and accent chairs",
+    "imageSecondary": "assets/images/about-chair.webp",
+    "imageSecondaryAlt": "Mustard armchair beside a brass floor lamp",
+    "stats": [
+      {
+        "icon": "Award",
+        "value": "12+",
+        "label": "Years of Craft"
+      },
+      {
+        "icon": "Layers",
+        "value": "350+",
+        "label": "Furniture Designs"
+      },
+      {
+        "icon": "Users",
+        "value": "5000+",
+        "label": "Happy Homes"
+      }
+    ]
+  }
+}

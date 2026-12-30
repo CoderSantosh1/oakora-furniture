@@ -1,0 +1,12 @@
+# Only the theme package is tracked; everything else is ignored.
+/*
+!/.gitignore
+!/assets/
+!/components/
+!/lib/
+!/content.json
+!/EXPORT-NOTES.txt
+!/theme.json
+*.zip
+*.log
+.DS_Store

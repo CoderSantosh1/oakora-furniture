@@ -1,0 +1,51 @@
+{
+  "key": "OakoraFurnitureFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "OakoraFurnitureFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "phone",
+    "email",
+    "address",
+    "socialLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo/white-logo.svg",
+    "logoImage": "assets/logo/white-logo.svg",
+    "logoAlt": "Oakora Furniture",
+    "phone": "+100000000000",
+    "email": "info@xyz.com",
+    "address": "123 Showroom Avenue, New York, NY 10001",
+    "phoneHref": "tel:+100000000000",
+    "emailHref": "mailto:info@xyz.com",
+    "copyright": "Copyright © 2026. All rights reserved.",
+    "socialLinks": [
+      {
+        "icon": "facebook",
+        "label": "facebook",
+        "url": "https://facebook.com",
+        "href": "https://facebook.com"
+      },
+      {
+        "icon": "instagram",
+        "label": "instagram",
+        "url": "https://instagram.com",
+        "href": "https://instagram.com"
+      },
+      {
+        "icon": "youtube",
+        "label": "youtube",
+        "url": "https://youtube.com",
+        "href": "https://youtube.com"
+      },
+      {
+        "icon": "linkedin",
+        "label": "linkedin",
+        "url": "https://linkedin.com",
+        "href": "https://linkedin.com"
+      }
+    ]
+  }
+}

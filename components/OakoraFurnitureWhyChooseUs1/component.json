@@ -1,0 +1,45 @@
+{
+  "key": "OakoraFurnitureWhyChooseUs1",
+  "sectionType": "WhyChooseUs",
+  "folder": "whychooseus",
+  "name": "OakoraFurnitureWhyChooseUs1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "points"
+  ],
+  "defaultContent": {
+    "eyebrow": "WHY CHOOSE US",
+    "title": "We Build Lasting",
+    "titleHighlight": "Home Comfort",
+    "description": "With honest materials, careful joinery and attentive service, we make sure your furniture feels right on day one and for years after.",
+    "image": "assets/images/why-choose.webp",
+    "imageAlt": "Furniture showroom with a grey sofa and armchairs",
+    "points": [
+      {
+        "icon": "Award",
+        "title": "Skilled Craftsmanship",
+        "description": "Built by experienced furniture makers."
+      },
+      {
+        "icon": "Leaf",
+        "title": "Quality Materials",
+        "description": "Seasoned wood and durable fabrics."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Assured Warranty",
+        "description": "Reliable after-sales care and support."
+      },
+      {
+        "icon": "Wrench",
+        "title": "Free Assembly",
+        "description": "Delivery and installation at your doorstep."
+      }
+    ]
+  }
+}

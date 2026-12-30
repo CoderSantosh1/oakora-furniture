@@ -1,0 +1,281 @@
+{
+  "sections": {
+    "Header": {
+      "OakoraFurnitureHeader1": {
+        "logo": "assets/logo/logo.svg",
+        "logoImage": "assets/logo/logo.svg",
+        "logoAlt": "Oakora Furniture",
+        "logoText": "Oakora",
+        "logoSub": "Handcrafted Home Furniture",
+        "phone": "+100000000000",
+        "phoneHref": "tel:+100000000000",
+        "topBar": {
+          "phone": "+100000000000",
+          "email": "info@xyz.com",
+          "address": "123 Showroom Avenue, New York, NY 10001",
+          "emailLabel": "Send Us Email",
+          "locationLabel": "Visit Showroom",
+          "emergencyLabel": "Call Our Store"
+        },
+        "menu": [
+          {
+            "label": "Home",
+            "name": "Home",
+            "href": "#home",
+            "url": "#home"
+          },
+          {
+            "label": "About Us",
+            "name": "About Us",
+            "href": "#about",
+            "url": "#about"
+          },
+          {
+            "label": "Collections",
+            "name": "Collections",
+            "href": "#services",
+            "url": "#services"
+          },
+          {
+            "label": "Why Choose Us",
+            "name": "Why Choose Us",
+            "href": "#why",
+            "url": "#why"
+          },
+          {
+            "label": "FAQs",
+            "name": "FAQs",
+            "href": "#faq",
+            "url": "#faq"
+          },
+          {
+            "label": "Contact Us",
+            "name": "Contact Us",
+            "href": "#contact",
+            "url": "#contact"
+          }
+        ],
+        "headerType": "sticky"
+      }
+    },
+    "Banner": {
+      "OakoraFurnitureBanner1": {
+        "id": "home",
+        "eyebrow": "SOLID WOOD & CUSTOM FURNITURE",
+        "title": "Furniture Made",
+        "titleHighlight": "For Real Living",
+        "description": "Handcrafted sofas, beds, dining sets and storage that bring warmth, comfort and lasting style to every room.",
+        "primaryButton": "Shop the Collection",
+        "primaryHref": "#services",
+        "secondaryButton": "Talk to Us",
+        "secondaryHref": "#contact",
+        "image": "assets/images/banner.webp",
+        "imageAlt": "Warm living room with a grey sofa and wooden coffee table"
+      }
+    },
+    "Features": {
+      "OakoraFurnitureFeatures1": {
+        "icon": "Sofa",
+        "title": "Crafted to Last",
+        "items": [
+          {
+            "icon": "Headset",
+            "title": "Design",
+            "text": "Expert Advice",
+            "badge": "24/7"
+          },
+          {
+            "icon": "Calendar",
+            "title": "Fast",
+            "text": "Home Delivery"
+          },
+          {
+            "icon": "Shield",
+            "title": "5-Year",
+            "text": "Warranty"
+          },
+          {
+            "icon": "Settings",
+            "title": "Custom",
+            "text": "Made to Order"
+          }
+        ]
+      }
+    },
+    "About": {
+      "OakoraFurnitureAbout1": {
+        "eyebrow": "ABOUT US",
+        "title": "Your Trusted Home of",
+        "titleHighlight": "Timeless Furniture",
+        "description": "Oakora designs and builds furniture for homes, offices and studios. Our craftspeople pair seasoned wood with durable fabrics, so every piece looks beautiful and stays dependable through years of daily use.",
+        "image": "assets/images/about-showroom.webp",
+        "imageAlt": "Styled living room with a leather sofa and accent chairs",
+        "imageSecondary": "assets/images/about-chair.webp",
+        "imageSecondaryAlt": "Mustard armchair beside a brass floor lamp",
+        "stats": [
+          {
+            "icon": "Award",
+            "value": "12+",
+            "label": "Years of Craft"
+          },
+          {
+            "icon": "Layers",
+            "value": "350+",
+            "label": "Furniture Designs"
+          },
+          {
+            "icon": "Users",
+            "value": "5000+",
+            "label": "Happy Homes"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "OakoraFurnitureServices1": {
+        "eyebrow": "OUR COLLECTIONS",
+        "title": "Explore Our",
+        "titleHighlight": "Furniture Range",
+        "subtitle": "From the living room to the home office, find pieces that fit your space, your style and your budget.",
+        "cardHref": "#contact",
+        "items": [
+          {
+            "title": "Living Room Sofas",
+            "image": "assets/images/living-sofa.webp",
+            "alt": "Green velvet three seater sofa"
+          },
+          {
+            "title": "Bedroom Furniture",
+            "image": "assets/images/bedroom.webp",
+            "alt": "Upholstered bed with bench and side cabinets"
+          },
+          {
+            "title": "Dining Sets",
+            "image": "assets/images/dining.webp",
+            "alt": "Dining table with green velvet chairs"
+          },
+          {
+            "title": "Study & Office",
+            "image": "assets/images/study-desk.webp",
+            "alt": "Wooden study desk and chair"
+          }
+        ]
+      }
+    },
+    "WhyChooseUs": {
+      "OakoraFurnitureWhyChooseUs1": {
+        "eyebrow": "WHY CHOOSE US",
+        "title": "We Build Lasting",
+        "titleHighlight": "Home Comfort",
+        "description": "With honest materials, careful joinery and attentive service, we make sure your furniture feels right on day one and for years after.",
+        "image": "assets/images/why-choose.webp",
+        "imageAlt": "Furniture showroom with a grey sofa and armchairs",
+        "points": [
+          {
+            "icon": "Award",
+            "title": "Skilled Craftsmanship",
+            "description": "Built by experienced furniture makers."
+          },
+          {
+            "icon": "Leaf",
+            "title": "Quality Materials",
+            "description": "Seasoned wood and durable fabrics."
+          },
+          {
+            "icon": "ShieldCheck",
+            "title": "Assured Warranty",
+            "description": "Reliable after-sales care and support."
+          },
+          {
+            "icon": "Wrench",
+            "title": "Free Assembly",
+            "description": "Delivery and installation at your doorstep."
+          }
+        ]
+      }
+    },
+    "FAQ": {
+      "OakoraFurnitureFAQ1": {
+        "eyebrow": "FAQS",
+        "title": "Frequently Asked",
+        "titleHighlight": "Questions",
+        "items": [
+          {
+            "question": "What types of furniture do you offer?",
+            "answer": "We offer living room, bedroom, dining and office furniture, along with storage units and custom-made pieces."
+          },
+          {
+            "question": "Can I order a custom size or finish?",
+            "answer": "Yes. Share your measurements and preferred wood finish or fabric, and our team will prepare a design and quote."
+          },
+          {
+            "question": "Do you deliver and assemble?",
+            "answer": "Yes. We deliver to your home and our team assembles the furniture at no extra effort from you."
+          },
+          {
+            "question": "How long does delivery take?",
+            "answer": "Ready pieces usually ship within a few days. Custom orders take longer, and we confirm the timeline before you pay."
+          },
+          {
+            "question": "Is there a warranty on your furniture?",
+            "answer": "Our furniture comes with a warranty against manufacturing defects. Terms vary by material and product."
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "OakoraFurnitureContact1": {
+        "eyebrow": "CONTACT US",
+        "title": "Get in",
+        "titleHighlight": "Touch",
+        "description": "Have a question, need a quote, or want a custom piece for your home? Fill out the form below and our team will get back to you shortly.",
+        "firstNameLabel": "First Name *",
+        "lastNameLabel": "Last Name *",
+        "emailLabel": "Email *",
+        "phoneLabel": "Phone Number *",
+        "subjectLabel": "Subject *",
+        "messageLabel": "Message *",
+        "buttonText": "Send Message"
+      }
+    },
+    "Footer": {
+      "OakoraFurnitureFooter1": {
+        "logo": "assets/logo/white-logo.svg",
+        "logoImage": "assets/logo/white-logo.svg",
+        "logoAlt": "Oakora Furniture",
+        "phone": "+100000000000",
+        "email": "info@xyz.com",
+        "address": "123 Showroom Avenue, New York, NY 10001",
+        "phoneHref": "tel:+100000000000",
+        "emailHref": "mailto:info@xyz.com",
+        "copyright": "Copyright © 2026. All rights reserved.",
+        "socialLinks": [
+          {
+            "icon": "facebook",
+            "label": "facebook",
+            "url": "https://facebook.com",
+            "href": "https://facebook.com"
+          },
+          {
+            "icon": "instagram",
+            "label": "instagram",
+            "url": "https://instagram.com",
+            "href": "https://instagram.com"
+          },
+          {
+            "icon": "youtube",
+            "label": "youtube",
+            "url": "https://youtube.com",
+            "href": "https://youtube.com"
+          },
+          {
+            "icon": "linkedin",
+            "label": "linkedin",
+            "url": "https://linkedin.com",
+            "href": "https://linkedin.com"
+          }
+        ]
+      }
+    }
+  }
+}

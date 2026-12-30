@@ -1,0 +1,76 @@
+{
+  "key": "oakora-furniture-20261230120000",
+  "title": "Oakora Furniture",
+  "type": "Single Page Website",
+  "categorySlug": "furniture",
+  "previewImage": "assets/preview.webp",
+  "image": "assets/preview.webp",
+  "previewDescription": "Oakora handcrafted home furniture store and custom furniture studio",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Banner",
+        "Features",
+        "About",
+        "Services",
+        "WhyChooseUs",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Banner",
+    "Features",
+    "About",
+    "Services",
+    "WhyChooseUs",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "Header": "OakoraFurnitureHeader1",
+    "Banner": "OakoraFurnitureBanner1",
+    "Features": "OakoraFurnitureFeatures1",
+    "About": "OakoraFurnitureAbout1",
+    "Services": "OakoraFurnitureServices1",
+    "WhyChooseUs": "OakoraFurnitureWhyChooseUs1",
+    "FAQ": "OakoraFurnitureFAQ1",
+    "Contact": "OakoraFurnitureContact1",
+    "Footer": "OakoraFurnitureFooter1"
+  },
+  "variables": {
+    "--blue-bg": "#3b2719",
+    "--hero-bg": "#221610",
+    "--font-body": "\"DM Sans\", sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#ffffff",
+    "--color-text": "var(--secondary-text)",
+    "--font-serif": "var(--font-heading)",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#b8642f",
+    "--color-brand": "var(--primary-bg)",
+    "--font-button": "\"DM Sans\", sans-serif",
+    "--header-text": "#33231a",
+    "--font-heading": "\"Playfair Display\", Georgia, serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#ffffff",
+    "--color-bg-main": "var(--secondary-bg)",
+    "--color-heading": "var(--secondary-text)",
+    "--color-primary": "var(--primary-bg)",
+    "--secondary-text": "#33231a",
+    "--primary-link-bg": "#b8642f",
+    "--color-text-light": "#6b5444",
+    "--secondary-link-bg": "#3b2719",
+    "--primary-link-color": "#ffffff"
+  },
+  "order": 390,
+  "status": "Active"
+}

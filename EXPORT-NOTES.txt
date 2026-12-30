@@ -1,0 +1,9 @@
+Lestow Theme Upload package (exported from Template Admin)
+Export key: oakora-furniture-20261230120000
+
+Next steps:
+1) Edit images / content / colors / logo in components + assets
+2) Ensure theme.json key is unique
+3) ZIP this folder and upload at /admin/theme-upload
+
+Warnings: none

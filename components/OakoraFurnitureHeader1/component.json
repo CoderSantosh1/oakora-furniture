@@ -1,0 +1,68 @@
+{
+  "key": "OakoraFurnitureHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "OakoraFurnitureHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoText",
+    "topBar"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo/logo.svg",
+    "logoImage": "assets/logo/logo.svg",
+    "logoAlt": "Oakora Furniture",
+    "logoText": "Oakora",
+    "logoSub": "Handcrafted Home Furniture",
+    "phone": "+100000000000",
+    "phoneHref": "tel:+100000000000",
+    "topBar": {
+      "phone": "+100000000000",
+      "email": "info@xyz.com",
+      "address": "123 Showroom Avenue, New York, NY 10001",
+      "emailLabel": "Send Us Email",
+      "locationLabel": "Visit Showroom",
+      "emergencyLabel": "Call Our Store"
+    },
+    "menu": [
+      {
+        "label": "Home",
+        "name": "Home",
+        "href": "#home",
+        "url": "#home"
+      },
+      {
+        "label": "About Us",
+        "name": "About Us",
+        "href": "#about",
+        "url": "#about"
+      },
+      {
+        "label": "Collections",
+        "name": "Collections",
+        "href": "#services",
+        "url": "#services"
+      },
+      {
+        "label": "Why Choose Us",
+        "name": "Why Choose Us",
+        "href": "#why",
+        "url": "#why"
+      },
+      {
+        "label": "FAQs",
+        "name": "FAQs",
+        "href": "#faq",
+        "url": "#faq"
+      },
+      {
+        "label": "Contact Us",
+        "name": "Contact Us",
+        "href": "#contact",
+        "url": "#contact"
+      }
+    ],
+    "headerType": "sticky"
+  }
+}
